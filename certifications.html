@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Certifications — Bibin Binoy</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="nav">
+  <div class="nav-inner">
+    <div class="brand">bibin<span>.</span>dev</div>
+    <nav class="links">
+      <a href="index.html">home</a>
+      <a href="about.html">about</a>
+      <a href="experience.html">experience</a>
+      <a href="projects.html">projects</a>
+      <a href="certifications.html" class="active">certifications</a>
+      <a href="education.html">education</a>
+      <a href="contact.html">contact</a>
+    </nav>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="index.html">home</a>
+      <a href="about.html">about</a>
+      <a href="experience.html">experience</a>
+      <a href="projects.html">projects</a>
+      <a href="certifications.html" class="active">certifications</a>
+      <a href="education.html">education</a>
+      <a href="contact.html">contact</a>
+    </div>
+  </header>
+
+<section class="page-hero">
+  <div class="pattern"></div>
+  <div class="wrap">
+    <div class="eyebrow"><span>//</span> verified credentials</div>
+    <h1 class="page-title">Certifications</h1>
+    <p class="page-lede">Formal training, assessed proficiency, and industry-recognized simulations — each backed by the original certificate.</p>
+  </div>
+</section>
+
+<main class="wrap">
+  <section>
+    <div class="certs-grid">
+
+      <div class="card cert-card">
+        <div class="cert-image-wrap">
+          <span class="cert-badge">✓ Verified</span>
+          <img src="assets/certs/cert-internship.jpg" alt="ACEIN Technologies Internship Certificate">
+        </div>
+        <div class="cert-body">
+          <div class="cert-title">Certificate of Internship — Full Stack Development Using Python</div>
+          <div class="cert-issuer">ACEIN Technologies Pvt. Ltd.</div>
+          <p class="cert-desc">Completed a hands-on internship building full stack applications with Python, covering backend logic, database work, and deployment fundamentals — nominated through Mangalam College of Engineering.</p>
+          <div class="cert-meta-row">
+            <span class="cert-date">16 Feb 2024 – 09 Mar 2024</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="card cert-card">
+        <div class="cert-image-wrap">
+          <span class="cert-badge">✓ Verified</span>
+          <img src="assets/certs/cert-nasscom.jpg" alt="NASSCOM Junior Software Developer Certificate">
+        </div>
+        <div class="cert-body">
+          <div class="cert-title">Junior Software Developer — Bronze</div>
+          <div class="cert-issuer">IT-ITeS Sector Skill Council · NASSCOM</div>
+          <p class="cert-desc">Cleared a national-level skills assessment for the Junior Software Developer role (QP No. SSC/Q0508), conforming to National Skill Qualifications Framework Level 4.</p>
+          <div class="cert-meta-row">
+            <span class="cert-date">Issued 15 Dec 2021</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="card cert-card">
+        <div class="cert-image-wrap">
+          <span class="cert-badge">✓ Verified</span>
+          <img src="assets/certs/cert-forage.jpg" alt="Electronic Arts Software Engineering Job Simulation Certificate">
+        </div>
+        <div class="cert-body">
+          <div class="cert-title">Software Engineering Job Simulation</div>
+          <div class="cert-issuer">Electronic Arts · via Forage</div>
+          <p class="cert-desc">Completed practical, real-world engineering tasks — writing a feature proposal, building a game object class, improving an inventory system, and a live bugfix exercise.</p>
+          <div class="cert-meta-row">
+            <span class="cert-date">Completed 09 Jul 2025</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="card cert-card">
+        <div class="cert-image-wrap">
+          <span class="cert-badge">✓ Verified</span>
+          <img src="assets/certs/cert-efset.jpg" alt="EF SET English Certificate">
+        </div>
+        <div class="cert-body">
+          <div class="cert-title">EF SET English Certificate — B1 Intermediate</div>
+          <div class="cert-issuer">EF Standard English Test</div>
+          <p class="cert-desc">Scored 45/100 on the EF SET scale (CEFR B1 Intermediate), with Upper Intermediate (B2) results in Listening and Speaking — confirming strong professional English communication.</p>
+          <div class="cert-meta-row">
+            <span class="cert-date">Awarded 25 Jun 2026</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-note">Idukki, Kerala, India · © 2026 Bibin Binoy</div>
+  </div>
+</footer>
+<script>
+  const navToggle = document.getElementById('navToggle');
+  const mobileMenu = document.getElementById('mobileMenu');
+  if(navToggle && mobileMenu){
+    navToggle.addEventListener('click', () => {
+      navToggle.classList.toggle('open');
+      mobileMenu.classList.toggle('open');
+    });
+  }
+</script>
+</body>
+</html>
